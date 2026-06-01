@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="315460a983700310354611d6feaad37e" label="Candidatos" max_length="40" name="x_1464028_test_0_u_candidatos" type="collection">
+        <element label="nome" max_length="40" name="nome" type="string"/>
+        <element display="true" label="email" max_length="40" name="email" type="string"/>
+        <element label="usuario" max_length="32" name="usuario" reference="sys_user" type="reference"/>
+        <element label="curriculo" max_length="40" name="curriculo" type="file_attachment"/>
+        <element label="telefone" max_length="40" name="telefone" type="phone_number_e164"/>
+        <element label="candidato" max_length="32" name="candidato" reference="x_1464028_test_0_u_candidatos" type="reference"/>
+        <element label="status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Avaliação Time Técnico" sequence="3" value="avalia_o_time_t_cnico"/>
+                <element inactive_on_update="false" label="Recebido" sequence="0" value="recebido"/>
+                <element inactive_on_update="false" label="Analisando Candidato" sequence="1" value="analisando_candidato"/>
+                <element inactive_on_update="false" label="Ajustes Solicitados" sequence="7" value="ajustes_solicitados"/>
+                <element inactive_on_update="false" label="Aprovado" sequence="5" value="aprovado"/>
+                <element inactive_on_update="false" label="Reprovado" sequence="6" value="reprovado"/>
+                <element inactive_on_update="false" label="Entrevista Técnica Agendada" sequence="4" value="entrevista_t_cnica_agendada"/>
+                <element inactive_on_update="false" label="Entrevista Pessoal Agendada" sequence="2" value="entrevista_pessoal_agendada"/>
+                <element inactive_on_update="false" label="Entrevista Cancelada" sequence="8" value="entrevista_cancelada"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="candidato"/>
+        </index>
+        <index name="index2">
+            <element name="usuario"/>
+        </index>
+    </element>
+</database>

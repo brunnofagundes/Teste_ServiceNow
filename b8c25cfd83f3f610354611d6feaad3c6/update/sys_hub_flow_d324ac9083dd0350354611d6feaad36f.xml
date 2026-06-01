@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from>049a0e497743011031e3b3c64b5a9996</copied_from>
+        <copied_from_name>FlowTemplate: Record Trigger</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>varias_candidaturas</internal_name>
+        <label_cache>[]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>varias candidaturas</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d324ac9083dd0350354611d6feaad36f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>varias candidaturas</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name>sys_hub_flow_d324ac9083dd0350354611d6feaad36f</sys_update_name>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:23</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d324ac9083dd0350354611d6feaad36f^sys_idNOT IN5324ac9083dd0350354611d6feaad375"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d324ac9083dd0350354611d6feaad36f</id>
+        <name>varias candidaturas</name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:19</sys_created_on>
+        <sys_id>5324ac9083dd0350354611d6feaad375</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:19</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=5324ac9083dd0350354611d6feaad375"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d324ac9083dd0350354611d6feaad36f^sys_idNOT IN1b24ac9083dd0350354611d6feaad381,d724ac9083dd0350354611d6feaad3b4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="varias candidaturas">d324ac9083dd0350354611d6feaad36f</model>
+        <model_id>d324ac9083dd0350354611d6feaad36f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d324ac9083dd0350354611d6feaad36f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:19</sys_created_on>
+        <sys_id>1b24ac9083dd0350354611d6feaad381</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1b24ac9083dd0350354611d6feaad381"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="varias candidaturas">d324ac9083dd0350354611d6feaad36f</model>
+        <model_id>d324ac9083dd0350354611d6feaad36f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d324ac9083dd0350354611d6feaad36f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:20</sys_created_on>
+        <sys_id>d724ac9083dd0350354611d6feaad3b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d724ac9083dd0350354611d6feaad3b4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d324ac9083dd0350354611d6feaad36f^sys_idNOT INeb24ec9083dd0350354611d6feaad30e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="varias candidaturas">d324ac9083dd0350354611d6feaad36f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:20</sys_created_on>
+        <sys_id>eb24ec9083dd0350354611d6feaad30e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:20</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+VYXW+rNhj+K4irTeokCEkIvTtLOq1S17OlOdtF1VnG2Ak6xGRgaHOq/ve9xkAIkDQf7XaS3kTKa2O/z+Pn/bDvn3UR+dMpja55LDAn9G4ZX3v6pY77Dib9gWPbXcswTcMyqeVapN91e9hxsKVf6AF2aQBTJ9gNKPz3uaARx8FkuaBgFtKMOJ7LsTnmHhZhtNQvRZTQC51F4XxC54sAC5jMcBCDMYw8GumX5oWefZavAZ+nOEjk/ydkdvtdozNAgsYCGShBBFb25doxzPP8GFZc/plPB8sCR7CUkMs+lx7e+PyrGiYzP/AiyvXL+wdAIJETRrDToQaxTKvTMWCzrun2LdfseBamhtGCvOataCFA2m6qn2m3amCFmT4Jyj3qlXQ0SIso9j7zYFnOmAEiBWSOn2L/G2w7MOQ8RgEUyTko/6KcH2VmIyzwHaxMRBLRgo/QJzRWdHiU4SQQw6pNTfi8EH7I1ScKtfo6DJI5v1Vs6OUCleNIYnCCLiRO6XkOg93Nwsdx4eUvPs8oyQeDkOCg/IcFCNZNhPTnWWd+ACeKFNNxmEQZ5PHV8PN4hP76NBn+ejVG46u7yfh6OLka6S8XeryMhwGO45WXQA/6J5F7KJ9z75ACKD8hkb8Qn4jw00KrLxdvETnDELSbMdmIHlIMxVWfKiKriKNgcVtIGUYpU1LZtQisv6/+aIaPMu4fQf0+xh7FGyLIZRsYaHFPtJBRjaRhdaAKdVss5ZZdgqlrGKcUTnlqPTSa5qFHg1FVa0rhyOeLREiKHzEXMRIhwp6HKqcip4JP+4eXQvueMRYlHLZCpSCakZYdQXlYN34M0O8htxQ8Z87IAy5UN064FoJy4EcjSQQ0C60IS3Y9x9McOfu9CJ2M3lzfKY4QmiMgCs0SF61xjGxn4Jj9TaFjkzUGs+CVQtL1hxd57jSgRFREz77E1X+/+XHs82mF3hJjdnwNiCU6CB6tYFBBjU8L68MxCbMpobQmjVri3CaQ/dOpaTLmUtYxbMkSiN1lpmEbPcw8yzBIZ6vYN0IQNfWvpdXC+C4p9W0S6nMJehvb9YMqAEnxB/toPV0PlHydzktbXv9+XKuVF2uv+lKKW5lHu2v8jbs87KUy+XuHl5l3rzAsCB8hrR1QXVxMvk6jMOFePf/KNTWfa6sZ2g/5Wfx4Wtm3WmlYGNHteNdnnA7Ko2vMSkRFSGO+bFYXZdy/jljMdB3apQaUDwsqh9tzHJfgDmN236Ydc6OkW108r/rxSqylbcG6KWG36jhtk/8eVeT/d/CoWpILubWSqLGPVzMeZ5QjgB2hQFaFRumYBr5Hi7HjMktjq3R1h3yLNzM2cEjPtG1iQ4qF1MK61MVmtwO47b416L2GfJurooWNarK5Uab/5PYvi4z0bUPS+aKGvoOXgI8SPjEVQpbg/fsuDteh7Bus3Ks0I1IXWpYow0i7DflP16t52h2Fop89Tp1Qa1JtwHYBLYWsnRVqNxSzRsMJSH8G+xpSecfacOYf7c2jFmHpOpUtbx6HEHrAewjtDnoOs9qLDXO254nN+M6no90xgaUbU2Fb57hrgkhb80zZSdZ70QMkUxNivrT1Shf9cUk5qnMvon3jI9Ahzn7QbiVra49pWaS3FIWsWslGoQYDGmyi+UzLvaWe5i41MaNwPAFc92BDTe5+YiWsWsGbyMvgO2vc6nrcaFzArOVXkRMC9jY9SS2Otr6WtfC1f8tBPRv3etaG+61Tfzprc/IVDOfTfOydj9K29La12O63bn3N1nJbkce6nHbsLs4Y9bs9/LV4cTKNwcO/4MMa7TsnAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d324ac9083dd0350354611d6feaad36f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:20</sys_created_on>
+        <sys_id>1b24ac9083dd0350354611d6feaad3b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d324ac9083dd0350354611d6feaad36f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-06-01 13:47:20</sys_created_on>
+        <sys_id>db24ac9083dd0350354611d6feaad3b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-06-01 13:47:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d324ac9083dd0350354611d6feaad36f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d324ac9083dd0350354611d6feaad36f"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d324ac9083dd0350354611d6feaad36f"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d324ac9083dd0350354611d6feaad36f"/>
+</record_update>

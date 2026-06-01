@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_1464028_test_0_usu_rio</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-05-11 14:24:29</sys_created_on>
+        <sys_id>0f4324e583700310354611d6feaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1464028_test_0_usu_rio</sys_name>
+        <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_update_name>sys_security_acl_0f4324e583700310354611d6feaad387</sys_update_name>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-05-11 14:24:29</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</application>
+        <file_path/>
+        <instance_id>499ed964eb59e658cbdefceacad0cd7c</instance_id>
+        <instance_name>dev340222</instance_name>
+        <name>sys_security_acl_0f4324e583700310354611d6feaad387</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Local</local_or_existing><name>x_1464028_test_0_usu_rio</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>davi.sousa</sys_created_by><sys_created_on>2026-05-11 14:24:29</sys_created_on><sys_id>0f4324e583700310354611d6feaad387</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1464028_test_0_usu_rio</sys_name><sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package><sys_policy/><sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope><sys_update_name>sys_security_acl_0f4324e583700310354611d6feaad387</sys_update_name><sys_updated_by>davi.sousa</sys_updated_by><sys_updated_on>2026-05-11 14:24:29</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-1266839567</payload_hash>
+        <record_name>x_1464028_test_0_usu_rio</record_name>
+        <reverted_from/>
+        <source>d1c2dcfd83f3f610354611d6feaad326</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-05-11 14:24:29</sys_created_on>
+        <sys_id>cf4324e583700310354611d6feaad398</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e176cd88a0000002</sys_recorded_at>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-05-11 14:24:29</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>cb4324e54f70031070ddf3da32a63d97</update_guid>
+        <update_guid_history>cb4324e54f70031070ddf3da32a63d97:-1266839567</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>davi.sousa</sys_created_by>
+        <sys_created_on>2026-05-11 14:27:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>29b5e83e00b94f889e2c43ae99049524</sys_id>
+        <sys_metadata>0f4324e583700310354611d6feaad387</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1464028_test_0_usu_rio</sys_name>
+        <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+        <sys_parent display_value="">7543a0e583700310354611d6feaad3fd</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+        <sys_scope_delete display_value="">3b5a923aab9844d2a0eeb9338648e1e4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_0f4324e583700310354611d6feaad387</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_0f4324e583700310354611d6feaad387">cf4324e583700310354611d6feaad398</sys_update_version>
+        <sys_updated_by>davi.sousa</sys_updated_by>
+        <sys_updated_on>2026-05-11 14:27:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

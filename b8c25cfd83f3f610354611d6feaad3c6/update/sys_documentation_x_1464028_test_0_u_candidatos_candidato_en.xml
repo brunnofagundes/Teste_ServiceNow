@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="candidato" label="candidato" language="en" table="x_1464028_test_0_u_candidatos">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>candidato</element>
+            <help/>
+            <hint/>
+            <label>candidato</label>
+            <language>en</language>
+            <name>x_1464028_test_0_u_candidatos</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>davi.sousa</sys_created_by>
+            <sys_created_on>2026-05-11 14:38:16</sys_created_on>
+            <sys_mod_count>4</sys_mod_count>
+            <sys_name>candidato</sys_name>
+            <sys_package display_value="Test" source="x_1464028_test_0">b8c25cfd83f3f610354611d6feaad3c6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Test">b8c25cfd83f3f610354611d6feaad3c6</sys_scope>
+            <sys_update_name>sys_documentation_x_1464028_test_0_u_candidatos_candidato_en</sys_update_name>
+            <sys_updated_by>davi.sousa</sys_updated_by>
+            <sys_updated_on>2026-05-11 14:38:19</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
